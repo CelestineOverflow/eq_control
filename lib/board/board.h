@@ -1,6 +1,9 @@
 #ifndef PINS_H
 #define PINS_H
 
+
+
+
 // BTT SKR Pico Pin Definitions
 // Based on Klipper configuration for RP2040
 
